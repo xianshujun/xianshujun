@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="196" viewBox="0 0 480 196"
+     role="img" aria-labelledby="title" aria-describedby="description" lang="en">
+  <title id="title">Selected open-source contributions</title>
+  <desc id="description">Five branches join a single line: kagent, ToolHive, MCP Go SDK, tRPC-Agent-Go, and A2A Samples.</desc>
+  <style>
+    :root {
+      --paper: #f7faf7;
+      --panel: #eef4ef;
+      --edge: #c5d3ca;
+      --ink:f2b;
+      --muted:d615a;
+      --dot: #bbcbc0;
+      --sage:;
+      --sea:d;
+      --trunk:a;
+      --ochre: #a4671c;
+      --clay: #a65343;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper:;
+        --panel:b28;
+        --edge:b504a;
+        --ink: #eff5eb;
+        --muted: #b2c5bc;
+        --dot:;
+        --sage: #a9d49c;
+        --sea:ccdb9;
+        --trunk:ccbdc;
+        --ochre: #e9bc78;
+        --clay: #efa391;
+      }
+    }
+    .project { font: 600 20px Inter, system-ui, sans-serif; fill: var(--ink); }
+    .lane { fill: none; stroke: currentColor; stroke-linecap: round; stroke-width: 3; }
+    .source { fill: var(--paper); stroke: currentColor; stroke-width: 2.25; }
+    /* With reduced motion or no animation support, render the completed graph. */
+    @media (prefers-reduced-motion: no-preference) {
+      .lane {
+        stroke-dasharray: 1 1;
+        animation: trace 1.25s ease-in-out var(--delay, 0s) 1 backwards;
+      }
+      .junction { animation: arrive .35s ease-out 1.55s 1 backwards; }
+    }
+    @keyframes trace { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    @keyframes arrive { from { opacity: .25; } to { opacity: 1; } }
+  </style>
+  <defs>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="2" r=".8" fill="var(--dot)"/>
+    </pattern>
+    <clipPath id="card"><rect x=".5" y=".5" width="479" height="195" rx="15"/></clipPath>
+  </defs>
+  <g aria-hidden="true">
+    <rect width="480" height="196" rx="15" fill="var(--paper)"/>
+    <g clip-path="url(#card)">
+      <rect x="261" width="219" height="196" fill="var(--panel)"/>
+      <rect x="261" width="219" height="196" fill="url(#grid)"/>
+    </g>
+    <rect x=".5" y=".5" width="479" height="195" rx="15" fill="none" stroke="var(--edge)"/>
+    <g stroke="var(--edge)" stroke-opacity=".55">
+      <path d="M18 47H247 M18 81H247 M18 115H247 M18 149H247"/>
+    </g>
+    <g style="color: var(--sage); --delay: .12s">
+      <text class="project" x="18" y="37">kagent</text>
+      <path class="lane" pathLength="1" d="M275 30H311C353 30 345 98 396 98"/>
+      <circle class="source" cx="275" cy="30" r="4"/>
+    </g>
+    <g style="color: var(--sea); --delay: .06s">
+      <text class="project" x="18" y="71">ToolHive</text>
+      <path class="lane" pathLength="1" d="M275 64H292C321 64 309 98 346 98"/>
+      <circle class="source" cx="275" cy="64" r="4"/>
+    </g>
+    <g style="color: var(--ochre); --delay: .18s">
+      <text class="project" x="18" y="139">tRPC-Agent-Go</text>
+      <path class="lane" pathLength="1" d="M275 132H292C321 132 309 98 346 98"/>
+      <circle class="source" cx="275" cy="132" r="4"/>
+    </g>
+    <g style="color: var(--clay); --delay: .24s">
+      <text class="project" x="18" y="173">A2A Samples</text>
+      <path class="lane" pathLength="1" d="M275 166H311C353 166 345 98 396 98"/>
+      <circle class="source" cx="275" cy="166" r="4"/>
+    </g>
+    <g style="color: var(--trunk)">
+      <text class="project" x="18" y="105">MCP Go SDK</text>
+      <path class="lane" pathLength="1" d="M275 98H436"/>
+      <circle class="source" cx="275" cy="98" r="4"/>
+      <g class="junction">
+        <circle class="source" cx="346" cy="98" r="3.5"/><circle class="source" cx="396" cy="98" r="3.5"/>
+        <rect x="428" y="85" width="26" height="26" rx="8" fill="currentColor"/>
+        <path d="M434 98h13m-5-5 5 5-5 5" fill="none" stroke="var(--paper)" stroke-width="2.25"
+              stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
