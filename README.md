@@ -1,28 +1,32 @@
-🇨🇳
-	👋 你好，我是 @xianshujun
- 
-  💻 热爱编程，享受将创意转化为工程化实现的乐趣
-  
-  🏫 就读于中国211大学软件工程专业
-  
-  🚀 技术栈以golang为核心，中间件/b端/c端开发设计
- 
-  📌 曾经在腾讯teg做后端开发，agent开发相关
+# 👋 你好，我是 xianshujun
 
-  📌 目前在讯飞消费者cbg，从事软件工程开发，很享受当前这份工作
-	
-  📫 联系我：2776085452@qq.com
- 🇺🇸
-   👋 Hi, I’m @xianshujun
+我主要用 Go 写后端，也做中间件和 AI Agent 开发。现在，我在科大讯飞消费者事业群做软件工程开发，喜欢把想法做成能亲手试用的工具。
 
-  💻 Passionate about coding and enjoy turning ideas into engineering solutions
-    
-  🏫 Undergraduate student majoring in Software Engineering at a Project 211 university in China
+**[个人主页 · xianshujun.github.io](https://xianshujun.github.io/)**　·　[给我写邮件](mailto:2776085452@qq.com)
 
-    🚀 Core tech stack:  Golang; focused on  middleware, and B2B/enterprise application design & development
+## 关于我
 
-    📌 Former Backend Developer at Tencent TEG, mainly involved in AI-related development and design
+- **工作经历** · 曾在腾讯技术工程事业群（TEG）做后端开发，参与过 AI Agent 相关工作。
+- **开发方向** · 以 Go 为主，做过中间件、面向企业的应用和面向消费者的产品。
+- **教育背景** · 就读于国内一所 211 大学的软件工程专业。
 
-    📌 Currently a Software Engineer at iFLYTEK Consumer BG, also involved in AI-related work
+## 开源贡献
 
-    📫 Reach me: 2776085452@qq.com
+- **kagent** · 补上 Amazon Bedrock 的区域服务地址，让使用 Bedrock 的 Agent 配置可以通过出站访问校验。[#3438](https://github.com/kagent-dev/kagent/pull/3438)
+- **ToolHive** · 修复虚拟 MCP 服务器（vMCP）读取 OIDC 客户端密钥的问题。[#6904](https://github.com/stacklok/toolhive/pull/6904)
+- **MCP Go SDK** · 让接收端中间件可以读取 JSON-RPC 请求 ID，方便在日志里追踪单次请求。[#1464](https://github.com/modelcontextprotocol/go-sdk/pull/1464)
+- **tRPC-Agent-Go** · 关闭执行追踪时，跳过执行快照的创建，减少不必要的开销。[#2705](https://github.com/trpc-group/trpc-agent-go/pull/2705)
+- **A2A Samples** · 添加 Go 自定义传输层示例，展示如何为 A2A 接入自己的传输实现。[#736](https://github.com/a2aproject/a2a-samples/pull/736)
+
+其他很多，但这里位置太小写不下了。未完待续
+
+<details>
+<summary><strong>English · About me</strong></summary>
+
+Hi, I’m xianshujun. I build backend services in Go and work on middleware and AI agents. I’m a software engineer at iFLYTEK’s Consumer Business Group. Previously, I worked on backend services and AI agents at Tencent TEG. I study software engineering at a Project 211 university in China.
+
+My open-source contributions include making JSON-RPC requests easier to trace in the MCP Go SDK and fixing OIDC client secret resolution in ToolHive.
+
+[Personal website](https://xianshujun.github.io/) · [Email me](mailto:2776085452@qq.com)
+
+</details>
