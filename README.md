@@ -2,7 +2,7 @@
 
 [中文](#中文) · [English](#english)
 
-![五个开源项目的分支汇入主线 · Five open-source branches merging into one](./assets/contributions.svg)
+![我最近被合并的 5 个 PR · My five most recently merged pull requests](./assets/contributions.svg)
 
 ## 中文
 
@@ -18,19 +18,19 @@
 
 ### 开源贡献
 
-我在这五个项目中最近合并的 PR，每天自动更新。
+我最近被合并的 5 个 PR，每天自动更新。
 
 <!-- contributions:zh:start -->
 
-- **kagent** · [#3438 · fix&#40;adk&#41;&#58; allow the Bedrock runtime origin in Harness egress](https://github.com/kagent-dev/kagent/pull/3438) · 2026年11月2日
-- **ToolHive** · [#6969 · fix&#40;operator&#41;&#58; warn once per spec generation for embedding service](https://github.com/stacklok/toolhive/pull/6969) · 2026年10月30日
-- **MCP Go SDK** · [#1544 · auth&#58; add ErrForbidden for valid tokens the resource must refuse](https://github.com/modelcontextprotocol/go-sdk/pull/1544) · 2026年11月24日
-- **tRPC-Agent-Go** · [#2786 · examples&#47;skill&#58; pin pytesseract and Pillow in the OCR skill install command](https://github.com/trpc-group/trpc-agent-go/pull/2786) · 2026年11月23日
-- **A2A Samples** · [#736 · feat&#40;samples&#47;go&#41;&#58; add a custom transport example](https://github.com/a2aproject/a2a-samples/pull/736) · 2026年11月13日
+- **agentmesh** · [#1069 · fix&#40;node&#41;&#58; drop cached label&#45;gate verdicts when the policy changes](https://github.com/google/agentmesh/pull/1069) · 2026年12月11日
+- **shipyard&#45;neo** · [#34 · fix&#40;bay&#41;&#58; resolve cargo bind source from Docker inspect](https://github.com/AstrBotDevs/shipyard-neo/pull/34) · 2026年12月10日
+- **spicedb** · [#3537 · fix&#40;datastore&#41;&#58; register the expired&#45;relationships GC metric](https://github.com/authzed/spicedb/pull/3537) · 2026年12月9日
+- **cadence** · [#8820 · test&#40;ci&#41;&#58; cover run&#40;&#41; label and comment paths in validate&#45;issue](https://github.com/cadence-workflow/cadence/pull/8820) · 2026年12月3日
+- **AstrBot** · [#11621 · fix&#58; show CLI upgrade instructions in the WebUI](https://github.com/AstrBotDevs/AstrBot/pull/11621) · 2026年12月3日
 
 <!-- contributions:zh:end -->
 
-其他很多，但这里位置太小写不下了。未完待续
+[其他还有很多，这里位置太小写不下了。未完待续 →](https://github.com/search?q=author%3Axianshujun+is%3Apr+is%3Amerged+is%3Apublic+-user%3Axianshujun&type=pullrequests)
 
 ---
 
@@ -48,16 +48,16 @@ I’m a software engineer at iFLYTEK’s Consumer Business Group. I build backen
 
 ### Open-source contributions
 
-My latest merged PR in each project, refreshed daily.
+My five most recently merged pull requests, updated daily.
 
 <!-- contributions:en:start -->
 
-- **kagent** · [#3438 · fix&#40;adk&#41;&#58; allow the Bedrock runtime origin in Harness egress](https://github.com/kagent-dev/kagent/pull/3438) · Nov 2, 2026
-- **ToolHive** · [#6969 · fix&#40;operator&#41;&#58; warn once per spec generation for embedding service](https://github.com/stacklok/toolhive/pull/6969) · Oct 30, 2026
-- **MCP Go SDK** · [#1544 · auth&#58; add ErrForbidden for valid tokens the resource must refuse](https://github.com/modelcontextprotocol/go-sdk/pull/1544) · Nov 24, 2026
-- **tRPC-Agent-Go** · [#2786 · examples&#47;skill&#58; pin pytesseract and Pillow in the OCR skill install command](https://github.com/trpc-group/trpc-agent-go/pull/2786) · Nov 23, 2026
-- **A2A Samples** · [#736 · feat&#40;samples&#47;go&#41;&#58; add a custom transport example](https://github.com/a2aproject/a2a-samples/pull/736) · Nov 13, 2026
+- **agentmesh** · [#1069 · fix&#40;node&#41;&#58; drop cached label&#45;gate verdicts when the policy changes](https://github.com/google/agentmesh/pull/1069) · Dec 11, 2026
+- **shipyard&#45;neo** · [#34 · fix&#40;bay&#41;&#58; resolve cargo bind source from Docker inspect](https://github.com/AstrBotDevs/shipyard-neo/pull/34) · Dec 10, 2026
+- **spicedb** · [#3537 · fix&#40;datastore&#41;&#58; register the expired&#45;relationships GC metric](https://github.com/authzed/spicedb/pull/3537) · Dec 9, 2026
+- **cadence** · [#8820 · test&#40;ci&#41;&#58; cover run&#40;&#41; label and comment paths in validate&#45;issue](https://github.com/cadence-workflow/cadence/pull/8820) · Dec 3, 2026
+- **AstrBot** · [#11621 · fix&#58; show CLI upgrade instructions in the WebUI](https://github.com/AstrBotDevs/AstrBot/pull/11621) · Dec 3, 2026
 
 <!-- contributions:en:end -->
 
-There’s more than I can fit here. To be continued!
+[There’s more than I can fit here. To be continued! →](https://github.com/search?q=author%3Axianshujun+is%3Apr+is%3Amerged+is%3Apublic+-user%3Axianshujun&type=pullrequests)

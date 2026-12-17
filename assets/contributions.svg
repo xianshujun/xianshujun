@@ -1,37 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="196" viewBox="0 0 480 196"
      role="img" aria-labelledby="title" aria-describedby="description" lang="en">
-  <title id="title">Selected open-source contributions</title>
-  <desc id="description">Five branches join a single line: kagent, ToolHive, MCP Go SDK, tRPC-Agent-Go, and A2A Samples.</desc>
+  <title id="title">My five most recently merged pull requests</title>
+  <desc id="description">Latest merges, newest first: google/agentmesh #1069, AstrBotDevs/shipyard-neo #34, authzed/spicedb #3537, cadence-workflow/cadence #8820, AstrBotDevs/AstrBot #11621.</desc>
   <style>
     :root {
       --paper: #f7faf7;
       --panel: #eef4ef;
       --edge: #c5d3ca;
-      --ink:f2b;
-      --muted:d615a;
+      --ink: #243f2b;
+      --muted: #4d615a;
       --dot: #bbcbc0;
-      --sage:;
-      --sea:d;
-      --trunk:a;
+      --sage: #448451;
+      --sea: #287d79;
+      --trunk: #36669a;
       --ochre: #a4671c;
       --clay: #a65343;
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --paper:;
-        --panel:b28;
-        --edge:b504a;
+        --paper: #161e1b;
+        --panel: #202b28;
+        --edge: #3b504a;
         --ink: #eff5eb;
         --muted: #b2c5bc;
-        --dot:;
+        --dot: #40534b;
         --sage: #a9d49c;
-        --sea:ccdb9;
-        --trunk:ccbdc;
+        --sea: #8ccdb9;
+        --trunk: #9ccbdc;
         --ochre: #e9bc78;
         --clay: #efa391;
       }
     }
-    .project { font: 600 20px Inter, system-ui, sans-serif; fill: var(--ink); }
+    .project { font: 600 16px ui-monospace, monospace; fill: var(--ink); }
+    .number { font: 14px ui-monospace, monospace; text-anchor: end; fill: var(--muted); }
     .lane { fill: none; stroke: currentColor; stroke-linecap: round; stroke-width: 3; }
     .source { fill: var(--paper); stroke: currentColor; stroke-width: 2.25; }
     /* With reduced motion or no animation support, render the completed graph. */
@@ -61,28 +62,33 @@
     <g stroke="var(--edge)" stroke-opacity=".55">
       <path d="M18 47H247 M18 81H247 M18 115H247 M18 149H247"/>
     </g>
+    <text class="project" x="18" y="36">agentmesh</text>
+    <text class="number" x="246" y="36">#1069</text>
+    <text class="project" x="18" y="70">shipyard-neo</text>
+    <text class="number" x="246" y="70">#34</text>
+    <text class="project" x="18" y="104">spicedb</text>
+    <text class="number" x="246" y="104">#3537</text>
+    <text class="project" x="18" y="138">cadence</text>
+    <text class="number" x="246" y="138">#8820</text>
+    <text class="project" x="18" y="172">AstrBot</text>
+    <text class="number" x="246" y="172">#11621</text>
     <g style="color: var(--sage); --delay: .12s">
-      <text class="project" x="18" y="37">kagent</text>
       <path class="lane" pathLength="1" d="M275 30H311C353 30 345 98 396 98"/>
       <circle class="source" cx="275" cy="30" r="4"/>
     </g>
     <g style="color: var(--sea); --delay: .06s">
-      <text class="project" x="18" y="71">ToolHive</text>
       <path class="lane" pathLength="1" d="M275 64H292C321 64 309 98 346 98"/>
       <circle class="source" cx="275" cy="64" r="4"/>
     </g>
     <g style="color: var(--ochre); --delay: .18s">
-      <text class="project" x="18" y="139">tRPC-Agent-Go</text>
       <path class="lane" pathLength="1" d="M275 132H292C321 132 309 98 346 98"/>
       <circle class="source" cx="275" cy="132" r="4"/>
     </g>
     <g style="color: var(--clay); --delay: .24s">
-      <text class="project" x="18" y="173">A2A Samples</text>
       <path class="lane" pathLength="1" d="M275 166H311C353 166 345 98 396 98"/>
       <circle class="source" cx="275" cy="166" r="4"/>
     </g>
     <g style="color: var(--trunk)">
-      <text class="project" x="18" y="105">MCP Go SDK</text>
       <path class="lane" pathLength="1" d="M275 98H436"/>
       <circle class="source" cx="275" cy="98" r="4"/>
       <g class="junction">
