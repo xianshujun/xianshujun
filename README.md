@@ -22,11 +22,11 @@
 
 <!-- contributions:zh:start -->
 
+- **skills** · [#310 · docs&#40;agents&#45;sdk&#41;&#58; link to the current webhook quick start](https://github.com/cloudflare/skills/pull/310) · 2026年12月17日
+- **go&#45;sdk** · [#1605 · mcp&#58; bound the client tools cache](https://github.com/modelcontextprotocol/go-sdk/pull/1605) · 2026年12月17日
 - **agentmesh** · [#1069 · fix&#40;node&#41;&#58; drop cached label&#45;gate verdicts when the policy changes](https://github.com/google/agentmesh/pull/1069) · 2026年12月11日
 - **shipyard&#45;neo** · [#34 · fix&#40;bay&#41;&#58; resolve cargo bind source from Docker inspect](https://github.com/AstrBotDevs/shipyard-neo/pull/34) · 2026年12月10日
 - **spicedb** · [#3537 · fix&#40;datastore&#41;&#58; register the expired&#45;relationships GC metric](https://github.com/authzed/spicedb/pull/3537) · 2026年12月9日
-- **cadence** · [#8820 · test&#40;ci&#41;&#58; cover run&#40;&#41; label and comment paths in validate&#45;issue](https://github.com/cadence-workflow/cadence/pull/8820) · 2026年12月3日
-- **AstrBot** · [#11621 · fix&#58; show CLI upgrade instructions in the WebUI](https://github.com/AstrBotDevs/AstrBot/pull/11621) · 2026年12月3日
 
 <!-- contributions:zh:end -->
 
@@ -52,11 +52,11 @@ My five most recently merged pull requests, updated daily.
 
 <!-- contributions:en:start -->
 
+- **skills** · [#310 · docs&#40;agents&#45;sdk&#41;&#58; link to the current webhook quick start](https://github.com/cloudflare/skills/pull/310) · Dec 17, 2026
+- **go&#45;sdk** · [#1605 · mcp&#58; bound the client tools cache](https://github.com/modelcontextprotocol/go-sdk/pull/1605) · Dec 17, 2026
 - **agentmesh** · [#1069 · fix&#40;node&#41;&#58; drop cached label&#45;gate verdicts when the policy changes](https://github.com/google/agentmesh/pull/1069) · Dec 11, 2026
 - **shipyard&#45;neo** · [#34 · fix&#40;bay&#41;&#58; resolve cargo bind source from Docker inspect](https://github.com/AstrBotDevs/shipyard-neo/pull/34) · Dec 10, 2026
 - **spicedb** · [#3537 · fix&#40;datastore&#41;&#58; register the expired&#45;relationships GC metric](https://github.com/authzed/spicedb/pull/3537) · Dec 9, 2026
-- **cadence** · [#8820 · test&#40;ci&#41;&#58; cover run&#40;&#41; label and comment paths in validate&#45;issue](https://github.com/cadence-workflow/cadence/pull/8820) · Dec 3, 2026
-- **AstrBot** · [#11621 · fix&#58; show CLI upgrade instructions in the WebUI](https://github.com/AstrBotDevs/AstrBot/pull/11621) · Dec 3, 2026
 
 <!-- contributions:en:end -->
 

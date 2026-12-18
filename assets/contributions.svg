@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="196" viewBox="0 0 480 196"
      role="img" aria-labelledby="title" aria-describedby="description" lang="en">
   <title id="title">My five most recently merged pull requests</title>
-  <desc id="description">Latest merges, newest first: google/agentmesh #1069, AstrBotDevs/shipyard-neo #34, authzed/spicedb #3537, cadence-workflow/cadence #8820, AstrBotDevs/AstrBot #11621.</desc>
+  <desc id="description">Latest merges, newest first: cloudflare/skills #310, modelcontextprotocol/go-sdk #1605, google/agentmesh #1069, AstrBotDevs/shipyard-neo #34, authzed/spicedb #3537.</desc>
   <style>
     :root {
       --paper: #f7faf7;
@@ -62,16 +62,16 @@
     <g stroke="var(--edge)" stroke-opacity=".55">
       <path d="M18 47H247 M18 81H247 M18 115H247 M18 149H247"/>
     </g>
-    <text class="project" x="18" y="36">agentmesh</text>
-    <text class="number" x="246" y="36">#1069</text>
-    <text class="project" x="18" y="70">shipyard-neo</text>
-    <text class="number" x="246" y="70">#34</text>
-    <text class="project" x="18" y="104">spicedb</text>
-    <text class="number" x="246" y="104">#3537</text>
-    <text class="project" x="18" y="138">cadence</text>
-    <text class="number" x="246" y="138">#8820</text>
-    <text class="project" x="18" y="172">AstrBot</text>
-    <text class="number" x="246" y="172">#11621</text>
+    <text class="project" x="18" y="36">skills</text>
+    <text class="number" x="246" y="36">#310</text>
+    <text class="project" x="18" y="70">go-sdk</text>
+    <text class="number" x="246" y="70">#1605</text>
+    <text class="project" x="18" y="104">agentmesh</text>
+    <text class="number" x="246" y="104">#1069</text>
+    <text class="project" x="18" y="138">shipyard-neo</text>
+    <text class="number" x="246" y="138">#34</text>
+    <text class="project" x="18" y="172">spicedb</text>
+    <text class="number" x="246" y="172">#3537</text>
     <g style="color: var(--sage); --delay: .12s">
       <path class="lane" pathLength="1" d="M275 30H311C353 30 345 98 396 98"/>
       <circle class="source" cx="275" cy="30" r="4"/>
