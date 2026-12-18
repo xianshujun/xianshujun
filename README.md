@@ -6,7 +6,7 @@
 
 ## 中文
 
-我主要用 Go 写后端，也做中间件和 AI Agent 开发。现在，我在科大讯飞消费者事业群做软件工程开发，喜欢把想法做成能亲手试用的工具。
+我主要用 Go 写后端，也做中间件和 AI Agent 开发。现在，我在科大讯飞消费者事业群做agent开发，喜欢把想法做成能亲手试用的工具。
 
 **[个人主页 · xianshujun.github.io](https://xianshujun.github.io/)**　·　[给我写邮件](mailto:2776085452@qq.com)
 
