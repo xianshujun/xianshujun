@@ -22,11 +22,11 @@
 
 <!-- contributions:zh:start -->
 
+- **k8sgpt** · [#2043 · fix&#58; tolerate unrelated aggregated API discovery failures](https://github.com/k8sgpt-ai/k8sgpt/pull/2043) · 2026年12月24日
 - **toolhive** · [#7423 · Reject non&#45;HTTP OAuth authorization URLs](https://github.com/stacklok/toolhive/pull/7423) · 2026年12月22日
 - **AstrBot** · [#11814 · fix&#40;docs&#41;&#58; state that file access scope does not cover MCP or plugin tools](https://github.com/AstrBotDevs/AstrBot/pull/11814) · 2026年12月22日
 - **skills** · [#310 · docs&#40;agents&#45;sdk&#41;&#58; link to the current webhook quick start](https://github.com/cloudflare/skills/pull/310) · 2026年12月17日
 - **go&#45;sdk** · [#1605 · mcp&#58; bound the client tools cache](https://github.com/modelcontextprotocol/go-sdk/pull/1605) · 2026年12月17日
-- **agentmesh** · [#1069 · fix&#40;node&#41;&#58; drop cached label&#45;gate verdicts when the policy changes](https://github.com/google/agentmesh/pull/1069) · 2026年12月11日
 
 <!-- contributions:zh:end -->
 
@@ -52,11 +52,11 @@ My five most recently merged pull requests, updated daily.
 
 <!-- contributions:en:start -->
 
+- **k8sgpt** · [#2043 · fix&#58; tolerate unrelated aggregated API discovery failures](https://github.com/k8sgpt-ai/k8sgpt/pull/2043) · Dec 24, 2026
 - **toolhive** · [#7423 · Reject non&#45;HTTP OAuth authorization URLs](https://github.com/stacklok/toolhive/pull/7423) · Dec 22, 2026
 - **AstrBot** · [#11814 · fix&#40;docs&#41;&#58; state that file access scope does not cover MCP or plugin tools](https://github.com/AstrBotDevs/AstrBot/pull/11814) · Dec 22, 2026
 - **skills** · [#310 · docs&#40;agents&#45;sdk&#41;&#58; link to the current webhook quick start](https://github.com/cloudflare/skills/pull/310) · Dec 17, 2026
 - **go&#45;sdk** · [#1605 · mcp&#58; bound the client tools cache](https://github.com/modelcontextprotocol/go-sdk/pull/1605) · Dec 17, 2026
-- **agentmesh** · [#1069 · fix&#40;node&#41;&#58; drop cached label&#45;gate verdicts when the policy changes](https://github.com/google/agentmesh/pull/1069) · Dec 11, 2026
 
 <!-- contributions:en:end -->
 
